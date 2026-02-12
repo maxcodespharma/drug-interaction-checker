@@ -1,0 +1,11 @@
+Warfarin,Aspirin
+Warfarin,NSAIDs
+Warfarin,Vitamin K
+Lisinopril,Potassium
+ACE Inhibitor,Potassium
+Digoxin,Amiodarone
+Simvastatin,Amiodarone
+Metformin,Alcohol
+Lithium,NSAIDs
+MAOIs,Tyramine-rich foods
+Clopidogrel,Omeprazole

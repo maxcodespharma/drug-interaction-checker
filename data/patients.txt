@@ -1,0 +1,15 @@
+P001|Warfarin,Aspirin,Ibuprofen
+P002|Lisinopril,Metformin,Amlodipine
+P003|Warfarin,NSAIDs
+P004|Metformin,Alcohol
+P005|Lisinopril,Potassium,Spironolactone
+P006|Simvastatin,Amiodarone
+P007|Atorvastatin,Metformin,Lisinopril
+P008|Digoxin,Amiodarone
+P009|Metformin,Glipizide,Insulin
+P010|Warfarin,Vitamin K
+P011|ACE Inhibitor,Potassium
+P012|Clopidogrel,Omeprazole
+P013|Metformin,Lisinopril,Atorvastatin
+P014|Lithium,NSAIDs
+P015|MAOIs,Tyramine-rich foods
